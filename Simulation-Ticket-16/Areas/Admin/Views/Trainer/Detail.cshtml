@@ -1,0 +1,11 @@
+﻿@using Simulation_Ticket_16.Models
+@model Trainer
+<div class="card" style="width: 18rem;">
+    <img src="~/images/@Model.Image" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <h5 class="card-title">@Model.Job</h5>
+        <p class="card-text">@Model.Description</p>
+        <a asp-action="Index" class="btn btn-primary">Back</a>
+    </div>
+</div>
